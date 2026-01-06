@@ -1,0 +1,68 @@
+
+stages:
+  - install
+  - build
+  - deploy
+
+install:
+  stage: install
+  tags:
+    - dcrunner
+  only:
+    - dev
+  cache:
+    key: $CI_COMMIT_REF_SLUG
+    paths:
+      - node_modules/
+  script:
+    - yarn
+
+build:
+  stage: build
+  tags:
+    - dcrunner
+  only:
+    - dev
+  cache:
+    key: $CI_COMMIT_REF_SLUG
+    paths:
+      - node_modules/
+    policy: pull
+  before_script:
+    - export NODE_OPTIONS="--max-old-space-size=3072"
+  script:
+    - echo "Building deploy package"
+    - CI=false npm install --legacy-peer-deps
+    - CI=false yarn run build
+    - echo "Build successful"
+  artifacts:
+    expire_in: 1 hour
+    paths:
+      - dist
+
+deploy:
+    stage: deploy
+    tags:
+      - dcrunner
+    before_script:
+    - apt-get update -qy
+    - apt-get install -y openssh-client
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+    - mkdir ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $SERVERIP >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+    script:
+      - echo "Deploying to server"
+      - ssh $SSH_USER@$SERVERIP "sudo rm -rf $DEST_DIR/*"
+      - scp -r $CI_PROJECT_DIR/dist/* $SSH_USER@$SERVERIP:$DEST_DIR/
+      - ssh $SSH_USER@$SERVERIP "sudo chown -R www-data:www-data $DEST_DIR/; sudo chmod -R 775 $DEST_DIR"
+      - ssh $SSH_USER@$SERVERIP "sudo systemctl restart nginx"
+      - echo "Deployed"
+    after_script:
+      - rm -rf $CI_PROJECT_DIR/*
+    environment:
+        name: production
+    only:
+      - dev

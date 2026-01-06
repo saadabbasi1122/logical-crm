@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "distance": "1 Miles",
+    "cod12to8": {
+      "allStates": 185,
+      "newYorkNewJersey": 185,
+      "losAngelesCounty": 185
+    },
+    "cod8to12": {
+      "allStates": 200,
+      "newYorkNewJersey": 200,
+      "losAngelesCounty": 200
+    }
+  },
+  {
+    "id": 2,
+    "distance": "2 Miles",
+    "cod12to8": {
+      "allStates": 195,
+      "newYorkNewJersey": 195,
+      "losAngelesCounty": 195
+    },
+    "cod8to12": {
+      "allStates": 210,
+      "newYorkNewJersey": 210,
+      "losAngelesCounty": 210
+    }
+  },
+  {
+    "id": 3,
+    "distance": "3 Miles",
+    "cod12to8": {
+      "allStates": 205,
+      "newYorkNewJersey": 205,
+      "losAngelesCounty": 205
+    },
+    "cod8to12": {
+      "allStates": 220,
+      "newYorkNewJersey": 220,
+      "losAngelesCounty": 220
+    }
+  },
+  {
+    "id": 4,
+    "distance": "4 Miles",
+    "cod12to8": {
+      "allStates": 215,
+      "newYorkNewJersey": 215,
+      "losAngelesCounty": 215
+    },
+    "cod8to12": {
+      "allStates": 230,
+      "newYorkNewJersey": 230,
+      "losAngelesCounty": 230
+    }
+  },
+  {
+    "id": 5,
+    "distance": "5 Miles",
+    "cod12to8": {
+      "allStates": 225,
+      "newYorkNewJersey": 225,
+      "losAngelesCounty": 225
+    },
+    "cod8to12": {
+      "allStates": 240,
+      "newYorkNewJersey": 240,
+      "losAngelesCounty": 240
+    }
+  },
+  {
+    "id": 6,
+    "distance": "6 Miles",
+    "cod12to8": {
+      "allStates": 235,
+      "newYorkNewJersey": 235,
+      "losAngelesCounty": 235
+    },
+    "cod8to12": {
+      "allStates": 250,
+      "newYorkNewJersey": 250,
+      "losAngelesCounty": 250
+    }
+  },
+  {
+    "id": 7,
+    "distance": "7 Miles",
+    "cod12to8": {
+      "allStates": 245,
+      "newYorkNewJersey": 245,
+      "losAngelesCounty": 245
+    },
+    "cod8to12": {
+      "allStates": 260,
+      "newYorkNewJersey": 260,
+      "losAngelesCounty": 260
+    }
+  },
+  {
+    "id": 8,
+    "distance": "8 Miles",
+    "cod12to8": {
+      "allStates": 255,
+      "newYorkNewJersey": 255,
+      "losAngelesCounty": 255
+    },
+    "cod8to12": {
+      "allStates": 270,
+      "newYorkNewJersey": 270,
+      "losAngelesCounty": 270
+    }
+  }
+]

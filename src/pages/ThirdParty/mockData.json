@@ -1,0 +1,113 @@
+[
+  {
+    "_id": "1",
+    "name": "Payment Gateway Inc",
+    "type": "Payment Processor",
+    "apiKey": "pk_live_abc123xyz789",
+    "status": "Active",
+    "integrationDate": "2024-01-15T10:30:00Z",
+    "contactEmail": "support@paymentgateway.com",
+    "contactPhone": "+1-555-0100",
+    "description": "Primary payment processing service"
+  },
+  {
+    "_id": "2",
+    "name": "SMS Service Provider",
+    "type": "Communication",
+    "apiKey": "sms_api_key_456def",
+    "status": "Active",
+    "integrationDate": "2024-01-14T14:20:00Z",
+    "contactEmail": "contact@smsprovider.com",
+    "contactPhone": "+1-555-0200",
+    "description": "SMS notification and messaging service"
+  },
+  {
+    "_id": "3",
+    "name": "Email Marketing Platform",
+    "type": "Marketing",
+    "apiKey": "email_api_789ghi",
+    "status": "Inactive",
+    "integrationDate": "2024-01-13T09:15:00Z",
+    "contactEmail": "help@emailmarketing.com",
+    "contactPhone": "+1-555-0300",
+    "description": "Email campaign management and automation"
+  },
+  {
+    "_id": "4",
+    "name": "Analytics Dashboard",
+    "type": "Analytics",
+    "apiKey": "analytics_key_123jkl",
+    "status": "Active",
+    "integrationDate": "2024-01-12T16:45:00Z",
+    "contactEmail": "support@analytics.com",
+    "contactPhone": "+1-555-0400",
+    "description": "Real-time analytics and reporting"
+  },
+  {
+    "_id": "5",
+    "name": "Cloud Storage Service",
+    "type": "Storage",
+    "apiKey": "storage_api_456mno",
+    "status": "Active",
+    "integrationDate": "2024-01-11T11:30:00Z",
+    "contactEmail": "info@cloudstorage.com",
+    "contactPhone": "+1-555-0500",
+    "description": "File storage and backup solution"
+  },
+  {
+    "_id": "6",
+    "name": "CRM Integration Tool",
+    "type": "CRM",
+    "apiKey": "crm_key_789pqr",
+    "status": "Active",
+    "integrationDate": "2024-01-10T13:20:00Z",
+    "contactEmail": "support@crmintegration.com",
+    "contactPhone": "+1-555-0600",
+    "description": "Customer relationship management integration"
+  },
+  {
+    "_id": "7",
+    "name": "Webhook Service",
+    "type": "Integration",
+    "apiKey": "webhook_api_123stu",
+    "status": "Active",
+    "integrationDate": "2024-01-09T08:45:00Z",
+    "contactEmail": "contact@webhookservice.com",
+    "contactPhone": "+1-555-0700",
+    "description": "Real-time webhook delivery service"
+  },
+  {
+    "_id": "8",
+    "name": "Document Management",
+    "type": "Document",
+    "apiKey": "doc_api_456vwx",
+    "status": "Inactive",
+    "integrationDate": "2024-01-08T15:10:00Z",
+    "contactEmail": "help@docmanagement.com",
+    "contactPhone": "+1-555-0800",
+    "description": "Document storage and management system"
+  },
+  {
+    "_id": "9",
+    "name": "Authentication Service",
+    "type": "Security",
+    "apiKey": "auth_key_789yza",
+    "status": "Active",
+    "integrationDate": "2024-01-07T12:00:00Z",
+    "contactEmail": "security@authservice.com",
+    "contactPhone": "+1-555-0900",
+    "description": "Multi-factor authentication provider"
+  },
+  {
+    "_id": "10",
+    "name": "Notification Service",
+    "type": "Notification",
+    "apiKey": "notif_api_123bcd",
+    "status": "Active",
+    "integrationDate": "2024-01-06T10:15:00Z",
+    "contactEmail": "support@notifications.com",
+    "contactPhone": "+1-555-1000",
+    "description": "Push notification and alert service"
+  }
+]
+

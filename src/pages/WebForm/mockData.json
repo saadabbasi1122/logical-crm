@@ -1,0 +1,113 @@
+{
+  "totals": { "total": 12, "leads": 9, "jobs": 3 },
+  "records": [
+    {
+      "contact_name": "Alos",
+      "email": "Alos@gmail.com",
+      "phone": "1669-5544-5545",
+      "location": "California",
+      "industry": "Towing",
+      "message": "Car Service",
+      "created_by": "Towing"
+    },
+    {
+      "contact_name": "Jane Cooper",
+      "email": "jane.cooper@example.com",
+      "phone": "(406) 555-0120",
+      "location": "Nevada",
+      "industry": "Car Service",
+      "message": "Tow request",
+      "created_by": "Dispatcher"
+    },
+    {
+      "contact_name": "Wade Warren",
+      "email": "wade.warren@example.com",
+      "phone": "(671) 555-0110",
+      "location": "Arizona",
+      "industry": "Towing",
+      "message": "Flat tire",
+      "created_by": "Portal"
+    },
+    {
+      "contact_name": "Leslie Alexander",
+      "email": "leslie.alexander@example.com",
+      "phone": "(480) 555-0103",
+      "location": "Utah",
+      "industry": "Towing",
+      "message": "Battery jump",
+      "created_by": "Agent"
+    },
+    {
+      "contact_name": "Guy Hawkins",
+      "email": "guy.hawkins@example.com",
+      "phone": "(219) 555-0114",
+      "location": "Texas",
+      "industry": "Car Service",
+      "message": "Fuel delivery",
+      "created_by": "Agent"
+    },
+    {
+      "contact_name": "Jacob Jones",
+      "email": "jacob.jones@example.com",
+      "phone": "(480) 555-0103",
+      "location": "Oregon",
+      "industry": "Towing",
+      "message": "Winch out",
+      "created_by": "Portal"
+    },
+    {
+      "contact_name": "Cody Fisher",
+      "email": "cody.fisher@example.com",
+      "phone": "(307) 555-0133",
+      "location": "Washington",
+      "industry": "Towing",
+      "message": "Accident recovery",
+      "created_by": "Dispatcher"
+    },
+    {
+      "contact_name": "Bessie Cooper",
+      "email": "bessie.cooper@example.com",
+      "phone": "(913) 555-0145",
+      "location": "California",
+      "industry": "Car Service",
+      "message": "Key lockout",
+      "created_by": "Agent"
+    },
+    {
+      "contact_name": "Courtney Henry",
+      "email": "courtney.henry@example.com",
+      "phone": "(684) 555-0102",
+      "location": "Idaho",
+      "industry": "Towing",
+      "message": "Impound",
+      "created_by": "Agent"
+    },
+    {
+      "contact_name": "Darlene Robertson",
+      "email": "darlene.robertson@example.com",
+      "phone": "(319) 555-0115",
+      "location": "California",
+      "industry": "Towing",
+      "message": "Tow to shop",
+      "created_by": "Portal"
+    },
+    {
+      "contact_name": "Arlene McCoy",
+      "email": "arlene.mccoy@example.com",
+      "phone": "(480) 555-0128",
+      "location": "California",
+      "industry": "Car Service",
+      "message": "Diagnostics",
+      "created_by": "Dispatcher"
+    },
+    {
+      "contact_name": "Devon Lane",
+      "email": "devon.lane@example.com",
+      "phone": "(775) 555-0100",
+      "location": "Nevada",
+      "industry": "Towing",
+      "message": "Storage release",
+      "created_by": "Agent"
+    }
+  ]
+}

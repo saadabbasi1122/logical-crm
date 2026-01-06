@@ -1,0 +1,134 @@
+[
+  {
+    "date": "Sun, Sep 28,2025",
+    "paid_calls": 3,
+    "converted_jobs": 1,
+    "job_status": 1,
+    "successful_jobs": 1,
+    "gross_profit": 45.5,
+    "vendor_payment": 20.0,
+    "queue_charges": 2.5,
+    "company_profit": 23.0
+  },
+  {
+    "date": "Mon, Sep 29,2025",
+    "paid_calls": 5,
+    "converted_jobs": 2,
+    "job_status": 2,
+    "successful_jobs": 2,
+    "gross_profit": 80.0,
+    "vendor_payment": 50.0,
+    "queue_charges": 4.0,
+    "company_profit": 26.0
+  },
+  {
+    "date": "Tue, Sep 30,2025",
+    "paid_calls": 2,
+    "converted_jobs": 0,
+    "job_status": 0,
+    "successful_jobs": 0,
+    "gross_profit": 10.0,
+    "vendor_payment": 20.0,
+    "queue_charges": 0.0,
+    "company_profit": -10.0
+  },
+  {
+    "date": "Wed, Oct 01,2025",
+    "paid_calls": 4,
+    "converted_jobs": 1,
+    "job_status": 1,
+    "successful_jobs": 1,
+    "gross_profit": 65.0,
+    "vendor_payment": 35.0,
+    "queue_charges": 3.0,
+    "company_profit": 27.0
+  },
+  {
+    "date": "Thu, Oct 02,2025",
+    "paid_calls": 6,
+    "converted_jobs": 3,
+    "job_status": 3,
+    "successful_jobs": 2,
+    "gross_profit": 120.0,
+    "vendor_payment": 70.0,
+    "queue_charges": 5.0,
+    "company_profit": 45.0
+  },
+  {
+    "date": "Thu, Oct 03,2025",
+    "paid_calls": 7,
+    "converted_jobs": 2,
+    "job_status": 4,
+    "successful_jobs": 3,
+    "gross_profit": 130.0,
+    "vendor_payment": 80.0,
+    "queue_charges": 5.0,
+    "company_profit": 50.0
+  },
+  {
+    "date": "Fri, Oct 04,2025",
+    "paid_calls": 8,
+    "converted_jobs": 4,
+    "job_status": 4,
+    "successful_jobs": 3,
+    "gross_profit": 150.0,
+    "vendor_payment": 90.0,
+    "queue_charges": 6.0,
+    "company_profit": 54.0
+  },
+  {
+    "date": "Sat, Oct 05,2025",
+    "paid_calls": 5,
+    "converted_jobs": 1,
+    "job_status": 2,
+    "successful_jobs": 1,
+    "gross_profit": 60.0,
+    "vendor_payment": 35.0,
+    "queue_charges": 3.5,
+    "company_profit": 21.5
+  },
+  {
+    "date": "Sun, Oct 06,2025",
+    "paid_calls": 9,
+    "converted_jobs": 4,
+    "job_status": 4,
+    "successful_jobs": 4,
+    "gross_profit": 170.0,
+    "vendor_payment": 95.0,
+    "queue_charges": 6.5,
+    "company_profit": 68.5
+  },
+  {
+    "date": "Mon, Oct 07,2025",
+    "paid_calls": 4,
+    "converted_jobs": 2,
+    "job_status": 2,
+    "successful_jobs": 2,
+    "gross_profit": 72.0,
+    "vendor_payment": 40.0,
+    "queue_charges": 2.0,
+    "company_profit": 30.0
+  },
+  {
+    "date": "Tue, Oct 08,2025",
+    "paid_calls": 10,
+    "converted_jobs": 5,
+    "job_status": 5,
+    "successful_jobs": 4,
+    "gross_profit": 200.0,
+    "vendor_payment": 110.0,
+    "queue_charges": 7.0,
+    "company_profit": 83.0
+  },
+  {
+    "date": "Wed, Oct 09,2025",
+    "paid_calls": 3,
+    "converted_jobs": 1,
+    "job_status": 1,
+    "successful_jobs": 1,
+    "gross_profit": 40.0,
+    "vendor_payment": 22.0,
+    "queue_charges": 2.2,
+    "company_profit": 15.8
+  }
+]
